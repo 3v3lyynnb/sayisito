@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios | Puentes de Papel</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    /* General */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #f5f9f6;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #6C4BA4; /* morado */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+}
+
+header .logo img {
+  height: 50px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+nav a.active {
+  border-bottom: 2px solid #fff;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-img img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Servicios */
+.servicio {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #f9fdfb;
+  border-bottom: 1px solid #ddd;
+}
+
+.servicio-titulo {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.color-naranja { color: #724FC9; }
+.color-azul { color: #724FC9; }
+.color-verde { color: #724FC9; }
+
+.servicio p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.servicio-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.servicio-content img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+.imagenes-horizontales {
+  display: flex;
+  justify-content: center;
+  gap: 1rem; 
+  margin-bottom: 1rem;
+}
+
+.imagenes-horizontales img {
+  width: 100%;
+  max-width: 400px; 
+  border-radius: 8px;
+}
+
+
+.btn {
+  background-color: #724FC9;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  font-weight: 500;
+  transition:  0.3s ease;
+}
+
+.btn:hover {
+  background-color: #56358c;
+}
+
+/* Footer */
+footer {
+  background-color: #357C42;
+  color: #ffffff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 2rem 1rem;
+}
+
+footer h4 {
+  margin-bottom: 0.5rem;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+footer a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer .social a img {
+  width: 24px;
+  margin-right: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-img img {
+    height: 160px;
+  }
+  .hero-text h2 {
+    font-size: 1.5rem;
+  }
+  .servicio-content img {
+    max-width: 100%;
+  }
+
+  
+}
+
+</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logofundacionsvg.svg" alt="Logo Fundación Puentes de Papel">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobrenosotros.html">Sobre nosotros</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="servicios.html" class="active">Servicios</a></li>
+        <li><a href="ayudanos.html">Ayúdanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-img">
+      <img src="niñosmirandoarriba.jpg" alt="Niños mirando hacia arriba">
+    </div>
+    <div class="hero-text">
+      <h2>Servicios</h2>
+    </div>
+  </section>
+
+  <!-- Servicio 1 -->
+  <section class="servicio">
+    <h3 class="servicio-titulo color-naranja">Atención Psicosocial Integral</h3>
+    <p>
+      Combina terapia breve, arte-terapia y círculos de conversación para fortalecer la autoestima, 
+la regulación emocional y la resiliencia. Se enfoca tanto en la prevención de la violencia como en la reparación
+ de experiencias difíciles.
+    </p>
+    <div class="servicio-content">
+      <div class="imagenes-horizontales">
+      <img src="niños-pintando.jpg" alt="Atención psicosocial con niños y adolescentes">
+      <img src="reunionniños.jpg" alt="Atención psicosocial con niños y adolescentes">
+      </div>
+      <a href="#" class="btn">Más información</a>
+    </div>
+  </section>
+
+  <!-- Servicio 2 -->
+  <section class="servicio">
+    <h3 class="servicio-titulo color-azul">Clínica de Derechos de la Infancia</h3>
+    <p>
+      Asesoría jurídica y talleres prácticos para que niños, adolescentes y sus familias conozcan sus derechos,
+ rutas de denuncia y mecanismos de protección.
+    </p>
+    <div class="servicio-content">
+      <div class="imagenes-horizontales">
+      <img src="blanquita.jpg" alt="Niños recibiendo asesoría en derechos">
+      <img src="negrita.jpg" alt="Niños recibiendo asesoría en derechos">
+      </div>
+      <a href="#" class="btn">Más información</a>
+    </div>
+  </section>
+
+  <!-- Servicio 3 -->
+  <section class="servicio">
+    <h3 class="servicio-titulo color-verde">Programa de Integración Intercultural</h3>
+    <p>
+       Encuentros creativos donde niños y familias de distintas culturas, etnias o contextos 
+migratorios comparten tradiciones, arte y narrativas.
+    </p>
+    <div class="servicio-content">
+      <img src="collage.jpg" alt="Niños y familias en un encuentro intercultural">
+      <a href="#" class="btn">Más información</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-section">
+      <h4>Conócenos</h4>
+      <ul>
+        <li><a href="sobrenosotros.html">Sobre nosotros</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="ayudanos.html">Ayúdanos</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Contáctanos</h4>
+      <p>Calle 5 # 14-45<br>Soacha<br>Cundinamarca, Colombia</p>
+      <p>Cel:(+57)3002288565 <br>Email: fundacionPuentesdePapel.org</p>
+    </div>
+    <div class="footer-section social">
+      <h4>Síguenos</h4>
+      <a href=""><img src="logofacesvg.svg" alt="Facebook"></a>
+      <a href=""><img src="logoigsvg.svg" alt="Instagram"></a>
+      <a href=""><img src="logox.svg" alt="X"></a>
+    </div>
+  </footer>
+
+</body>
+</html>
